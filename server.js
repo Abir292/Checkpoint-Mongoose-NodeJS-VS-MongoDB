@@ -1,6 +1,5 @@
 const express=require("express");
 
-
 const app=express();
 // const port = 5000;
 const port = process.env.PORT || 5000;
@@ -15,6 +14,8 @@ db_connect()
 
 app.use(express.json());
 app.use("/user", require("./Routes/user"))
+app.use("/product", require("./Routes/product"))
+
 
 
 
